@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuis PSAS Matematika Wajib Kelas XI — bersama Tio</title>
+<style>
+:root{--tx:#fff;--mut:rgba(255,255,255,.66);--blue:#0a84ff;--ok:#30d158;--no:#ff6961;--g:rgba(255,255,255,.13);--gb:rgba(255,255,255,.3);color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;color:var(--tx);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;background:linear-gradient(160deg,#1c1b4d,#3a1c71 45%,#0f4c81);background-attachment:fixed;overflow-x:hidden}
+.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.75;z-index:0;animation:fl 18s ease-in-out infinite alternate}
+.b1{width:340px;height:340px;background:#ff5fa2;top:-90px;left:-80px}
+.b2{width:380px;height:380px;background:#32d3ff;bottom:-120px;right:-100px;animation-delay:-6s}
+.b3{width:260px;height:260px;background:#ffb340;top:45%;left:55%;opacity:.45;animation-delay:-11s}
+@keyframes fl{to{transform:translate(50px,-40px) scale(1.15)}}
+.wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 16px 70px}
+h1,h2{font-weight:700;letter-spacing:-.02em;line-height:1.25}
+h1{font-size:2rem;margin:.1em 0 .3em}h2{font-size:1.28rem;margin:.7em 0 .9em}
+.brand{color:var(--mut);font-size:.85rem;font-weight:500;text-align:center}
+.glass,.card,.bub{background:var(--g);-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);border:1px solid var(--gb);box-shadow:0 10px 40px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.35)}
+.card{border-radius:28px;padding:22px;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.tio{display:flex;gap:12px;align-items:flex-end;margin:16px 0}
+.tio svg{flex:none;width:58px;height:58px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3));animation:bob 3.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.bub{border-radius:22px 22px 22px 6px;padding:11px 16px;font-size:.95rem;min-height:50px;transition:opacity .2s}
+.bub b{font-weight:600}
+.meta{color:var(--mut);font-size:.82rem}
+.bar{height:6px;background:rgba(255,255,255,.15);margin:10px 0 6px;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#64d2ff,#0a84ff);border-radius:9px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:rgba(255,255,255,.1);color:var(--tx);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:12px 15px;margin:8px 0;font:inherit;cursor:pointer;transition:transform .15s,background .25s,border-color .25s}
+.opt b{color:#8ecbff;min-width:1.2em;font-weight:600}
+.opt:hover{background:rgba(255,255,255,.18)}.opt:active{transform:scale(.97)}
+.opt.on{background:rgba(10,132,255,.45);border-color:#64b5ff}
+.opt.ok{background:rgba(48,209,88,.35);border-color:var(--ok)}.opt.no{background:rgba(255,69,58,.35);border-color:var(--no)}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.tf{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,.14);padding:8px 0;flex-wrap:wrap}
+.tf:last-of-type{border:0}
+.tf .opt{display:inline-flex;width:auto;margin:3px 4px 3px 0;padding:7px 16px;border-radius:99px}
+textarea,input{width:100%;background:rgba(0,0,0,.22);color:var(--tx);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:12px 15px;font:inherit;margin-top:6px}
+textarea{min-height:100px;resize:vertical}
+::placeholder{color:rgba(255,255,255,.45)}
+.gold{background:var(--blue);color:#fff;border:0;border-radius:99px;padding:12px 28px;font:600 1rem inherit;font-family:inherit;cursor:pointer;box-shadow:0 6px 20px rgba(10,132,255,.5);transition:transform .15s,filter .2s}
+.gold:hover{filter:brightness(1.12)}.gold:active{transform:scale(.95)}
+.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:11px 22px;font:inherit;cursor:pointer;transition:transform .15s,background .2s}
+.ghost:hover{background:rgba(255,255,255,.24)}.ghost:active{transform:scale(.95)}
+.act{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.exp{margin-top:16px;padding:13px 16px;border-radius:18px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.16);font-size:.94rem;animation:in .4s}
+.big{font:700 4.5rem/1 -apple-system,system-ui,sans-serif;letter-spacing:-.04em;background:linear-gradient(#fff,#8ecbff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.14);padding:8px 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@supports not (backdrop-filter:blur(1px)){.card,.bub{background:rgba(40,30,90,.85)}}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="wrap">
+<div class="brand">Matematika Wajib · Kelas XI · PSAS 2026/2027</div>
+<div class="tio"><svg viewBox="0 0 64 64" aria-label="Tio"><circle cx="32" cy="36" r="24" fill="#ffd479"/><path d="M8 24l24-11 24 11-24 11z" fill="#1b1830" stroke="#f1ecde" stroke-width="1.5"/><path d="M50 27v12" stroke="#f1ecde" stroke-width="2"/><circle cx="23" cy="42" r="3.2" fill="#1b1830"/><circle cx="41" cy="42" r="3.2" fill="#1b1830"/><path d="M24 50q8 7 16 0" fill="none" stroke="#1b1830" stroke-width="2.4" stroke-linecap="round"/></svg>
+<div class="bub" id="tio" aria-live="polite"></div></div>
+<main id="app"></main></div>
+<script>
+const Q=[];let tp='';const S=t=>tp=t;
+const M=(q,o,a,e)=>Q.push({t:'mc',m:tp,q,o,a,e});
+const X=(q,o,a,e)=>Q.push({t:'mx',m:tp,q,o,a,e});
+const T=(q,o,a,e)=>Q.push({t:'tf',m:tp,q,o,a,e});
+const U=(q,a,e)=>Q.push({t:'ur',m:tp,q,a,e});
+const L={mc:'Pilihan ganda',mx:'Pilihan ganda kompleks',tf:'Benar/Salah',ur:'Uraian'};
+
+S('Relasi dan fungsi');
+M('Diketahui A = {1, 2, 3} dan B = {a, b, c}. Relasi berikut yang merupakan fungsi dari A ke B adalah ...',['{(1,a), (2,b)}','{(1,a), (1,b), (2,c), (3,c)}','{(1,a), (2,b), (3,b)}','{(1,a), (2,b), (3,c), (3,a)}'],2,'Setiap anggota A harus tepat satu pasangan di B. Hanya pilihan C yang memenuhi.');
+M('Diketahui A = {1, 2, 3, 4} dan B = {p, q, r}. Relasi yang BUKAN fungsi dari A ke B adalah ...',['{(1,p), (2,q), (3,r), (4,r)}','{(1,p), (2,p), (3,p), (4,p)}','{(1,p), (2,q), (3,r)}','{(1,q), (2,p), (3,r), (4,p)}'],2,'Pada pilihan C anggota 4 tidak memiliki pasangan.');
+M('Banyak fungsi yang dapat dibentuk dari A = {1, 2} ke B = {x, y, z} adalah ...',['3','6','9','8'],2,'n(B)^n(A) = 3² = 9.');
+S('Domain fungsi');
+M('Domain fungsi f(x) = √(x − 3) adalah ...',['x ≥ 3','x > 3','x ≤ 3','x ∈ R'],0,'Syarat: x − 3 ≥ 0, maka x ≥ 3.');
+M('Domain fungsi f(x) = 5/(x − 2) adalah ...',['x ≠ 2','x > 2','x ≠ 5','x ≥ 2'],0,'Penyebut tidak boleh nol, jadi x ≠ 2.');
+M('Domain fungsi f(x) = √(2x + 6) dengan x ∈ R adalah ...',['x ≥ −3','x ≥ 3','x ≤ −3','x > −3'],0,'2x + 6 ≥ 0 → x ≥ −3.');
+S('Operasi dan nilai fungsi');
+X('Diketahui f(x) = 2x + 1 dan g(x) = x² − 3. Pilih SEMUA pernyataan yang benar.',['(f + g)(2) = 6','(f − g)(3) = 2','(f · g)(1) = −6','(f/g)(2) = 5'],[0,2,3],'f(2)=5, g(2)=1 → jumlah 6, hasil bagi 5. f(3)=7, g(3)=6 → selisih 1 (B salah). f(1)=3, g(1)=−2 → kali −6.');
+X('Diketahui f(x) = x + 4 dan g(x) = 3x − 2. Pilih SEMUA pernyataan yang benar.',['(f + g)(1) = 6','(f − g)(2) = 2','(f · g)(1) = 6','(f/g)(2) = 3/2'],[0,1,3],'f(1)=5, g(1)=1: jumlah 6, kali 5 (C salah). f(2)=6, g(2)=4: selisih 2, bagi 3/2.');
+S('Komposisi fungsi');
+M('Jika f(x) = 2x + 3 dan g(x) = x − 1, maka (g∘f)(x) = ...',['2x + 2','2x + 1','2x − 1','2x + 4'],0,'g(f(x)) = (2x + 3) − 1 = 2x + 2.');
+M('Jika f(x) = x² dan g(x) = x + 5, maka (g∘f)(x) = ...',['x² + 5','(x + 5)²','x² + 10x + 25','x² − 5'],0,'g(f(x)) = x² + 5.');
+M('Jika f(x) = 3x − 1 dan g(x) = 2x + 4, maka (g∘f)(x) = ...',['6x + 2','6x + 3','6x − 2','6x + 4'],0,'g(f(x)) = 2(3x − 1) + 4 = 6x + 2.');
+M('Diketahui g(x) = x + 2 dan (f∘g)(x) = x² + 4x + 1. Rumus f(x) = ...',['x² − 3','x² + 3','x² − 4x + 1','x² + 2'],0,'Misal t = x + 2 → x = t − 2. f(t) = (t−2)² + 4(t−2) + 1 = t² − 3.');
+M('Diketahui g(x) = 2x − 1 dan (f∘g)(x) = 6x − 1. Rumus f(x) = ...',['3x + 2','3x − 2','6x + 2','3x + 1'],0,'t = 2x − 1 → x = (t+1)/2. f(t) = 3(t+1) − 1 = 3t + 2.');
+M('Diketahui g(x) = x − 1 dan (f∘g)(x) = x² + 2x. Rumus f(x) = ...',['x² + 4x + 3','x² + 2x + 1','x² + 4x − 3','x² + 3'],0,'x = t + 1 → f(t) = (t+1)² + 2(t+1) = t² + 4t + 3.');
+M('Diketahui f(x) = 2x + 3 dan (f∘g)(x) = 4x + 11. Rumus g(x) = ...',['2x + 4','2x + 8','4x + 4','2x + 7'],0,'2g(x) + 3 = 4x + 11 → g(x) = 2x + 4.');
+M('Diketahui f(x) = 3x − 2 dan (f∘g)(x) = 6x² + 1. Rumus g(x) = ...',['2x² + 1','2x² − 1','6x² + 3','2x² + 3'],0,'3g(x) − 2 = 6x² + 1 → g(x) = 2x² + 1.');
+M('Diketahui f(x) = x + 5 dan (f∘g)(x) = x² − 2. Rumus g(x) = ...',['x² − 7','x² + 3','x² − 3','x² + 7'],0,'g(x) + 5 = x² − 2 → g(x) = x² − 7.');
+S('Sudut pusat dan sudut keliling');
+M('Sudut keliling yang menghadap busur AB besarnya 35°. Besar sudut pusat yang menghadap busur yang sama adalah ...',['70°','35°','17,5°','105°'],0,'Sudut pusat = 2 × sudut keliling = 70°.');
+M('Sudut keliling yang menghadap busur PQ besarnya 40°. Besar sudut pusat yang menghadap busur PQ adalah ...',['80°','20°','40°','160°'],0,'2 × 40° = 80°.');
+M('Sudut pusat suatu lingkaran besarnya 110°. Sudut keliling yang menghadap busur yang sama adalah ...',['55°','110°','220°','27,5°'],0,'Sudut keliling = ½ × 110° = 55°.');
+S('Sudut pada lingkaran');
+M('BD adalah diameter lingkaran dan C titik pada lingkaran. Besar ∠BCD adalah ...',['90°','60°','180°','45°'],0,'Sudut keliling yang menghadap diameter selalu 90°.');
+M('BD diameter lingkaran, C titik pada lingkaran, dan ∠CBD = 35°. Besar ∠CDB adalah ...',['55°','35°','65°','145°'],0,'∠BCD = 90°, sehingga ∠CDB = 180° − 90° − 35° = 55°.');
+S('Diameter dan tali busur');
+M('BD diameter lingkaran dengan panjang 10 cm. Titik C pada lingkaran dan CD = 6 cm. Panjang tali busur BC = ... cm',['8','4','7','16'],0,'∠BCD = 90°. BC = √(10² − 6²) = 8.');
+M('BD diameter = 26 cm dan CD = 10 cm. Panjang tali busur BC = ... cm',['24','16','20','18'],0,'BC = √(676 − 100) = √576 = 24.');
+M('BD diameter = 20 cm dan CD = 16 cm. Panjang tali busur BC = ... cm',['12','8','14','6'],0,'BC = √(400 − 256) = √144 = 12.');
+S('Segi empat tali busur');
+X('Segi empat ABCD adalah segi empat tali busur dengan ∠A = 80° dan ∠B = 95°. Pilih SEMUA pernyataan yang benar.',['∠C = 100°','∠D = 85°','∠A + ∠C = 190°','∠B + ∠D = 180°'],[0,1,3],'Sudut berhadapan berjumlah 180°: ∠C = 100°, ∠D = 85°.');
+X('ABCD segi empat tali busur dengan ∠ABC = 70°. Pilih SEMUA pernyataan yang benar.',['∠ADC = 110°','∠ADC = 70°','Sudut pusat yang menghadap busur AC (tidak memuat B) = 140°','Sudut pusat yang menghadap busur AC = 35°'],[0,2],'∠ADC = 180° − 70° = 110°. Sudut pusat = 2 × 70° = 140°.');
+S('Juring cincin');
+X('Pizza berbentuk juring cincin: jari-jari dalam 10 cm, lebar cincin 4 cm, sudut pusat 72°. Pilih SEMUA pernyataan yang benar.',['Jari-jari luar = 14 cm','Panjang busur luar = 5,6π cm','Panjang busur dalam = 2π cm','Luas juring cincin = 19,2π cm²'],[0,1,3],'R = 14. Busur luar = 72/360 · 2π · 14 = 5,6π. Busur dalam = 4π (C salah). Luas = 0,2 · π(196 − 100) = 19,2π.');
+X('Juring cincin dengan jari-jari dalam 7 cm, lebar cincin 7 cm, sudut pusat 90° (π = 22/7). Pilih SEMUA pernyataan yang benar.',['Jari-jari luar = 14 cm','Panjang busur luar = 22 cm','Panjang busur dalam = 11 cm','Luas daerah = 231 cm²'],[0,1,2],'Busur luar = ¼ · 2 · 22/7 · 14 = 22. Busur dalam = 11. Luas = ¼ · 22/7 · (196 − 49) = 115,5 (D salah).');
+S('Grafik fungsi: domain dan range');
+T('Grafik f(x) = x + 1 digambar pada domain −1 ≤ x ≤ 3.',['Domain: −1 ≤ x ≤ 3','Range: 0 ≤ y ≤ 4','f(2) = 3','f(3) = 3'],[1,1,1,0],'f(−1) = 0 dan f(3) = 4, sehingga range 0 ≤ y ≤ 4. f(3) = 4, bukan 3.');
+T('Grafik f(x) = x² digambar pada domain −2 ≤ x ≤ 2.',['Range: 0 ≤ y ≤ 4','f(−2) = −4','f(1) = 1','Range: −4 ≤ y ≤ 4'],[1,0,1,0],'f(−2) = 4. Nilai terkecil 0 dan terbesar 4.');
+S('Operasi fungsi');
+T('Diketahui f(x) = 3x − 1 dan g(x) = x + 2.',['(f + g)(x) = 4x + 1','(f − g)(x) = 2x − 3','(f/g)(x) = (3x − 1)/(x + 2), x ≠ −2','(f/g)(1) = 1'],[1,1,1,0],'(f/g)(1) = 2/3, bukan 1.');
+T('Diketahui f(x) = x² dan g(x) = x − 3.',['(f + g)(x) = x² + x − 3','(f − g)(x) = x² − x − 3','(f/g)(x) terdefinisi untuk x ≠ 3','(f · g)(2) = −4'],[1,0,1,1],'(f − g)(x) = x² − (x − 3) = x² − x + 3. (f·g)(2) = 4 · (−1) = −4.');
+S('Komposisi fungsi');
+T('Diketahui f(x) = 2x + 1 dan g(x) = x².',['(f∘g)(x) = 2x² + 1','(f∘g)(2) = 9','(f∘g)(x) = (g∘f)(x)'],[1,1,0],'(g∘f)(x) = (2x + 1)² = 4x² + 4x + 1, berbeda dengan (f∘g)(x).');
+T('Diketahui f(x) = x − 3 dan g(x) = 2x.',['(f∘g)(x) = 2x − 3','(f∘g)(4) = 5','(g∘f)(x) = 2x − 3'],[1,1,0],'(g∘f)(x) = 2(x − 3) = 2x − 6.');
+S('Segiempat tali busur');
+T('ABCD segi empat tali busur dengan ∠A = (3x + 10)° dan ∠C = (2x + 20)°.',['x = 30','∠A = 100°','∠C = 90°'],[1,1,0],'5x + 30 = 180 → x = 30. ∠A = 100°, ∠C = 80°.');
+T('ABCD segi empat tali busur dengan ∠B = (4x)° dan ∠D = (2x + 60)°.',['x = 20','∠B = 80°','∠D = 120°'],[1,1,0],'6x + 60 = 180 → x = 20. ∠B = 80°, ∠D = 100°.');
+S('Layang-layang garis singgung');
+T('Dari titik P di luar lingkaran berpusat O (r = 5 cm) ditarik garis singgung PA dan PB. PO = 13 cm.',['PA = 12 cm','Luas layang-layang OAPB = 60 cm²','Keliling layang-layang OAPB = 36 cm'],[1,1,0],'PA = √(169 − 25) = 12. Luas = 2 · ½ · 5 · 12 = 60. Keliling = 2(5 + 12) = 34.');
+T('Dari titik P ditarik garis singgung PA dan PB ke lingkaran berpusat O (r = 6 cm), PA = 8 cm.',['PO = 10 cm','Luas layang-layang OAPB = 48 cm²','Keliling layang-layang OAPB = 24 cm'],[1,1,0],'PO = √(36 + 64) = 10. Luas = 2 · ½ · 6 · 8 = 48. Keliling = 2(6 + 8) = 28.');
+S('Komposisi fungsi (uraian)');
+U('Diketahui f(x) = 2x − 1 dan g(x) = x² + 3. Tentukan (f∘g)(x) dan (g∘f)(x).','(f∘g)(x) = 2x² + 5 dan (g∘f)(x) = 4x² − 4x + 4','(f∘g)(x) = 2(x² + 3) − 1 = 2x² + 5. (g∘f)(x) = (2x − 1)² + 3 = 4x² − 4x + 4.');
+U('Diketahui f(x) = 3x + 2 dan g(x) = x − 4. Tentukan (f∘g)(x) dan (g∘f)(x).','(f∘g)(x) = 3x − 10 dan (g∘f)(x) = 3x − 2','(f∘g)(x) = 3(x − 4) + 2 = 3x − 10. (g∘f)(x) = (3x + 2) − 4 = 3x − 2.');
+S('Fungsi invers dan masalah kontekstual');
+U('Tentukan invers dari f(x) = (2x + 1)/(x − 3), x ≠ 3.','f⁻¹(x) = (3x + 1)/(x − 2)','y(x − 3) = 2x + 1 → xy − 3y = 2x + 1 → x(y − 2) = 3y + 1 → x = (3y + 1)/(y − 2).');
+U('Hubungan suhu Celsius dan Fahrenheit: F = (9/5)C + 32. Tentukan suhu Celsius jika suhu Fahrenheit 86°.','30°C','C = (5/9)(F − 32) = (5/9)(54) = 30.');
+U('Biaya taksi daring y = 5.000 + 3.000x rupiah, dengan x jarak dalam km. Jika biaya Rp26.000, berapa jarak tempuhnya?','7 km','Invers: x = (y − 5.000)/3.000 = 21.000/3.000 = 7.');
+S('Sudut keliling dan diameter lingkaran');
+U('AB adalah diameter lingkaran sepanjang 20 cm dan titik C pada lingkaran dengan AC = 12 cm. Tentukan besar ∠ACB dan jarak B–C.','∠ACB = 90° dan BC = 16 cm','Sudut keliling menghadap diameter = 90°. BC = √(20² − 12²) = √256 = 16.');
+U('AB diameter lingkaran sepanjang 34 cm dan titik C pada lingkaran dengan AC = 16 cm. Tentukan ∠ACB dan jarak B–C.','∠ACB = 90° dan BC = 30 cm','BC = √(34² − 16²) = √(1156 − 256) = √900 = 30.');
+S('Sudut luar lingkaran');
+U('Dari titik P di luar lingkaran ditarik dua garis memotong lingkaran di A, B dan C, D. Sudut pusat busur AB (yang jauh) = 150° dan sudut keliling busur CD (yang dekat) = 20°. Tentukan besar sudut P.','55°','Busur CD = 2 × 20° = 40°. ∠P = ½(150° − 40°) = 55°.');
+U('Dari titik P di luar lingkaran ditarik dua garis memotong lingkaran. Sudut pusat busur jauh = 170° dan sudut keliling busur dekat = 15°. Tentukan besar sudut P.','70°','Busur dekat = 30°. ∠P = ½(170° − 30°) = 70°.');
+S('Garis singgung persekutuan luar dua lingkaran');
+U('Dua lingkaran berjari-jari 8 cm dan 3 cm berjarak pusat 13 cm. Hitung panjang garis singgung persekutuan luarnya.','12 cm','l = √(13² − (8 − 3)²) = √(169 − 25) = 12.');
+U('Dua lingkaran berjari-jari 10 cm dan 4 cm berjarak pusat 10 cm. Hitung panjang garis singgung persekutuan luarnya.','8 cm','l = √(10² − 6²) = √64 = 8.');
+
+const $=s=>document.querySelector(s),app=$('#app');
+const say=h=>$('#tio').innerHTML=h;
+let list,i,sc,sel,chk,log,nm='Teman';
+function home(){
+ say('Halo, aku <b>Tio</b>! Aku akan menemanimu berlatih '+Q.length+' soal PSAS Matematika Wajib kelas XI. Siap?');
+ app.innerHTML='<div class="card"><h1>Latihan PSAS Matematika</h1><p class="meta">Relasi dan fungsi, komposisi fungsi, serta lingkaran. Soal mengikuti kisi-kisi: pilihan ganda, pilihan ganda kompleks, benar/salah, dan uraian.</p><label for="nm">Namamu</label><input id="nm" placeholder="Tulis namamu" maxlength="30"><div class="act"><button class="gold" data-go="seq">Mulai berurutan</button><button class="ghost" data-go="rnd">Acak soal</button></div></div>';
+}
+function start(r){
+ const n=($('#nm')||{}).value;nm=n&&n.trim()||'Teman';
+ list=Q.map((q,k)=>k);if(r)list.sort(()=>Math.random()-.5);
+ i=0;sc=0;log=[];show();
+}
+function show(){
+ const q=Q[list[i]];sel=q.t=='mx'||q.t=='tf'?[]:null;chk=false;
+ let h='<div class="card"><div class="meta">Soal '+(i+1)+' dari '+Q.length+' · '+q.m+' · '+L[q.t]+'</div><div class="bar"><i style="width:'+i/Q.length*100+'%"></i></div><h2>'+q.q+'</h2>';
+ if(q.t=='mc'||q.t=='mx')h+=q.o.map((o,k)=>'<button class="opt" data-k="'+k+'"><b>'+'ABCD'[k]+'</b><span>'+o+'</span></button>').join('');
+ if(q.t=='tf')h+=q.o.map((s,k)=>'<div class="tf" id="r'+k+'"><span>'+s+'</span><span><button class="opt" data-k="'+k+'" data-v="1">Benar</button><button class="opt" data-k="'+k+'" data-v="0">Salah</button></span></div>').join('');
+ if(q.t=='ur')h+='<textarea id="ta" placeholder="Tulis langkah dan jawabanmu di sini"></textarea>';
+ h+='<div id="ex"></div><div class="act" id="ac"><button class="gold" data-do="ck">'+(q.t=='ur'?'Lihat pembahasan':'Periksa jawaban')+'</button></div></div>';
+ app.innerHTML=h;
+ say(q.t=='ur'?'Soal uraian. Coba kerjakan di kertas dulu, lalu cocokkan dengan pembahasanku ya.':q.t=='mx'?'Ini bisa lebih dari satu jawaban. Teliti ya!':q.t=='tf'?'Tentukan setiap pernyataan, benar atau salah.':'Baca pelan-pelan, lalu pilih jawabanmu.');
+}
+function mark(){document.querySelectorAll('.opt').forEach(b=>{const q=Q[list[i]],k=+b.dataset.k;
+ b.classList.toggle('on',q.t=='mc'?sel===k:q.t=='mx'?sel.includes(k):sel[k]==b.dataset.v)})}
+function end(ok,q){
+ chk=true;if(ok)sc++;log.push([q.m,ok]);
+ const A=q.t=='mc'?'ABCD'[q.a]:q.t=='mx'?q.a.map(k=>'ABCD'[k]).join(', '):q.t=='tf'?q.a.map(v=>v?'B':'S').join(' – '):q.a;
+ $('#ex').innerHTML='<div class="exp"><b>Jawaban: '+A+'</b><br>'+q.e+'</div>';
+ $('#ac').innerHTML='<button class="gold" data-do="nx">'+(i+1<Q.length?'Soal berikutnya':'Lihat hasil')+'</button>';
+ say(ok?['Tepat sekali, '+nm+'! ✨','Mantap, benar!','Hebat! Pertahankan ya.'][i%3]:['Belum tepat, tapi tidak apa-apa. Baca pembahasannya ya.','Hampir! Perhatikan langkahnya di bawah.','Salah itu bagian dari belajar. Yuk lihat caranya.'][i%3]);
+}
+function check(){
+ const q=Q[list[i]];
+ if(q.t=='ur'){$('#ex').innerHTML='<div class="exp"><b>Jawaban: '+q.a+'</b><br>'+q.e+'</div>';
+  $('#ac').innerHTML='<span class="meta">Menurutmu jawabanmu?</span><button class="ghost" data-self="1">Sudah benar</button><button class="ghost" data-self="0">Belum tepat</button>';
+  say('Cocokkan dengan jujur ya, '+nm+'. Itu cara belajar yang paling jitu.');return}
+ if(q.t=='mc'&&sel===null||q.t=='mx'&&!sel.length||q.t=='tf'&&q.o.some((_,k)=>sel[k]===undefined)){say('Pilih jawabanmu dulu ya.');return}
+ let ok;
+ if(q.t=='mc'){ok=sel==q.a;document.querySelectorAll('.opt').forEach(b=>{const k=+b.dataset.k;if(k==q.a)b.classList.add('ok');else if(k==sel)b.classList.add('no')})}
+ if(q.t=='mx'){ok=sel.slice().sort().join()==q.a.join();document.querySelectorAll('.opt').forEach(b=>{const k=+b.dataset.k,c=q.a.includes(k);b.classList.remove('on');if(c)b.classList.add('ok');else if(sel.includes(k))b.classList.add('no')})}
+ if(q.t=='tf'){ok=q.o.every((_,k)=>sel[k]==q.a[k]);q.o.forEach((_,k)=>{const r=$('#r'+k);r.classList.add(sel[k]==q.a[k]?'ok':'no');r.querySelectorAll('.opt').forEach(b=>b.classList.toggle('ok',b.dataset.v==q.a[k]))})}
+ end(ok,q);
+}
+function result(){
+ const p=Math.round(sc/Q.length*100),by={};log.forEach(([m,o])=>{by[m]=by[m]||[0,0];by[m][1]++;if(o)by[m][0]++});
+ say(p>=80?'Luar biasa, '+nm+'! Kamu siap menghadapi PSAS. 🎓':p>=60?'Bagus, '+nm+'! Ulangi materi yang masih merah, pasti naik.':'Jangan menyerah, '+nm+'. Ulangi lagi pelan-pelan, aku temani.');
+ app.innerHTML='<div class="card"><h2>Hasil latihan '+nm+'</h2><div class="big">'+p+'</div><p class="meta">Benar '+sc+' dari '+Q.length+' soal</p>'+Object.entries(by).map(([m,v])=>'<div class="row"><span>'+m+'</span><span style="color:var(--'+(v[0]==v[1]?'ok':'no')+')">'+v[0]+'/'+v[1]+'</span></div>').join('')+'<div class="act"><button class="gold" data-go="seq">Ulangi berurutan</button><button class="ghost" data-go="rnd">Acak soal</button></div></div>';
+}
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go){start(d.go=='rnd');return}
+ if(d.do=='ck'){check();return}
+ if(d.do=='nx'){++i<Q.length?show():result();return}
+ if(d.self!==undefined){end(d.self=='1',Q[list[i]]);return}
+ if(chk||d.k===undefined)return;
+ const q=Q[list[i]],k=+d.k;
+ if(q.t=='mc')sel=k;else if(q.t=='mx')sel=sel.includes(k)?sel.filter(x=>x!=k):[...sel,k];else sel[k]=+d.v;
+ mark();
+});
+home();
+</script></body></html>
